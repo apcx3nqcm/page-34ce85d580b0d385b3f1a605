@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ywkjc.cn/sitemap.xml

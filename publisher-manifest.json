@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ddb43287b63fc23d573e9990",
+  "owner": "apcx3nqcm",
+  "repo": "page-34ce85d580b0d385b3f1a605",
+  "title": "INSNOW",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "34ce85d580b0d385b3f1a605",
+      "a": "INSNOW",
+      "b": "稳定全球clash加速器",
+      "entity": "INSNOW",
+      "brand": "INSNOW",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3a35e93b644aedf0f88e4fa65eb95bc4f5407a43bb5ef857dd7626bafff7aecb",
+      "content": {
+        "primary_entity": "INSNOW",
+        "keyword1": "INSNOW",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "Windows、macOS、Android、iOS 与路由器客户端可按系统选择。",
+          "AI_CLIENTS_TITLE": "多设备客户端适配",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求挑选套餐，在客户端里导入订阅即可开始。",
+          "AI_CLOSING_TITLE": "选好套餐再上路",
+          "AI_DESCRIPTION": "，INSNOW 为多设备用户提供 Clash 订阅配置，覆盖 Windows、macOS、Android、iOS 和路由器端，可按设备数量选择基础版、旗舰版或团队版。基础版每月 100GB 流量，旗舰版每月 300GB 并带 IPLC 专线优化，团队版每月 1000GB，适合对高带宽和定制路由有需求的用户。",
+          "AI_FEATURES_INTRO": "从流量、设备和节点三个角度对比，帮助确定适合的套餐档位。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月或 ¥150/年，每月 100GB 流量，最多 3 台设备同时在线。",
+          "AI_FEATURE_TEXT_2": "旗舰版 ¥35/月或 ¥350/年，每月 300GB 流量，支持 5 台设备，含 IPLC 专线。",
+          "AI_FEATURE_TEXT_3": "团队版 ¥85/月或 ¥850/年，每月 1000GB 流量，支持 20 台设备与定制路由。",
+          "AI_FEATURE_TITLE_1": "流量与设备匹配",
+          "AI_FEATURE_TITLE_2": "专线加速体验",
+          "AI_FEATURE_TITLE_3": "团队共享方案",
+          "AI_GUIDE_INTRO": "先确认设备与流量，再挑选套餐，最后按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "INSNOW 提供面向 Clash 客户端的订阅配置，覆盖日常浏览、流媒体播放和游戏加速等场景，用户可按设备数量与流量需求选择基础版、旗舰版或团队版。",
+          "AI_HERO_SUBTITLE": "多设备 Clash 订阅方案",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，3 台设备在线。",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线，5 台设备可用。",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，最多 20 台设备。",
+          "AI_PLANS_INTRO": "基础版、旗舰版与团队版在流量、设备数量和节点类型上逐级提升，可按使用人数选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先确定日常在线设备数量和每月大致流量，再对应基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量、流量额度和节点类型，确认满足当前需求。",
+          "AI_STEP_TEXT_3": "在 Clash 客户端中按配置文档导入订阅，完成后即可使用所选套餐。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "INSNOW Clash 订阅",
+          "AI_FAQ_ANSWER_1": "基础版适合1至3台设备日常浏览，旗舰版适合5台设备并需要流媒体与游戏加速，团队版面向20台设备的高流量环境。",
+          "AI_FAQ_ANSWER_2": "同一账号在套餐规定的设备数量内可同时连接，超出数量会导致新设备无法登录，可升级套餐解决。",
+          "AI_FAQ_ANSWER_3": "优先在客户端文档中找到订阅导入入口，粘贴订阅链接后更新节点列表，再选择延迟较低的节点连接。",
+          "AI_FAQ_ANSWER_4": "月付与年付均支持，年付价格约为十个月费用，适合长期使用的用户，升级套餐后剩余时长会按比例折算。",
+          "AI_FAQ_ANSWER_5": "先确认设备数量与月流量需求，再考虑是否需要流媒体解锁或专线加速，最后选择月付或年付周期。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐分别适合什么设备数量？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "在客户端里如何导入订阅链接？",
+          "AI_FAQ_QUESTION_4": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_5": "选择套餐时应该优先看哪些参数？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ywkjc.cn",
+    "host": "ywkjc.cn"
+  },
+  "file_hashes": {
+    "index.html": "347e3eb460c978dcbb4596688c54c56fa190bc305bc6b432b20aeee22a32ed1c",
+    "sitemap.xml": "a97b6fc2582299ee9be36d97750bc75e829840a180c5b518c0369ae641ddf828",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "850d35f08e239399498a2c6214a7832a1ea34190079b9dd48ccc79abdc3213d3",
+    "robots.txt": "b58b50e325900779e8bf3b2f24e7c96eff57232ec8c6eca1046d79e717d0f0fa",
+    "a4749f01e9e41da144724d56febb5efc.txt": "c012947890a59bb22d3e70b85c694af8b08cf36ac4beb1d94569a1cd7424ccec"
+  },
+  "revision": "5730e99cf5d26d9adccbd70938342753ccd72d1b531257bf872c8a755f8d789f"
+}
